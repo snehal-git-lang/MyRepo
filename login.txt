@@ -1,0 +1,1 @@
+Login information about user id and password along with date and time
