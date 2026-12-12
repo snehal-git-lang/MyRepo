@@ -1,1 +1,2 @@
 This file contains details regarding singning of user and their timelines
+It also contains duration from sign-in to sign-out
