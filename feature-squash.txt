@@ -1,0 +1,3 @@
+Feature Squash - Initial Implementation
+Feature Squash - Added validation
+Feature-squash - Added error handling
