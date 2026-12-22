@@ -1,0 +1,10 @@
+name:  Hello World # Name of the workflow
+on:  workflow_dispatch
+  jobs:
+        myjob: #Unique ID name of job
+                name: Greet  # Display name for this job in Github UI
+                runs-on:  ubuntu-latest #Specified virtual machine
+                steps:
+                        name:  Hello Step
+                        run:  echo"Welcome to Github Actions"
+
