@@ -1,0 +1,8 @@
+name: Hello World
+on:  workflow_dispatch
+  jobs: 
+        MyJob:
+            runs-on:  ubuntu-latest
+                steps:
+                    - name: Greet
+                       run: echo "Welcome to Github Actions"
