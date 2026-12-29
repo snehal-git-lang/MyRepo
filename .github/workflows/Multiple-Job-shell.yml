@@ -18,7 +18,6 @@ jobs:
         run: |
           echo "Initializing test job"
           echo "...In-progress..."
-          echo "test job completed successfully"
+          echo "test job completed sucessfully"
         
           
-  
