@@ -1,6 +1,6 @@
 name: Push Event Trigger
 on: push
-Jobs:
+jobs:
   job1:
     name: Build
     runs-on: ubuntu-latest
