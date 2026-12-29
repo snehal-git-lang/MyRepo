@@ -2,7 +2,7 @@
 
 name: Pull Trigger
 on: 
-  push:
+  pull:
     branches:
       - main
       - develop
