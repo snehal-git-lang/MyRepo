@@ -1,0 +1,24 @@
+#This workflow is based on practicing multiple job in workflow as well their dependecies and multiple shell commands
+name:  Job Dependencies
+on:  workflow_dispatch
+jobs:
+  Build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build step
+        run:  |  # Executed multiple shell commands
+          echo "Initializing build job"
+          echo "...In-progress..."
+          echo "build job completed successfully"
+  Test:
+    runs-on: ubuntu-latest
+    needs: Build  # Executing job sequentially creating job dependencies
+    steps:
+    - name: test step
+      run: |
+        echo "Initializing test job"
+        echo "...In-progress..."
+        echo "test job completed sucessfully"
+        
+          
+  
