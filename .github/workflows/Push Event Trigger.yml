@@ -1,0 +1,11 @@
+name: Push Event Trigger
+on: push
+Jobs:
+  job1:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Step
+        run:  |
+            echo "build is in-progress"
+            echo "Build Job completed successfully"
