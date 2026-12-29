@@ -14,11 +14,11 @@ jobs:
     runs-on: ubuntu-latest
     needs: Build  # Executing job sequentially creating job dependencies
     steps:
-    - name: test step
-      run: |
-        echo "Initializing test job"
-        echo "...In-progress..."
-        echo "test job completed sucessfully"
+      - name: test step
+        run: |
+          echo "Initializing test job"
+          echo "...In-progress..."
+          echo "test job completed successfully"
         
           
   
