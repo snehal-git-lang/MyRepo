@@ -2,8 +2,8 @@ name: Daily Maintenance
 on:  
      workflow_dispatch: 
      schedule:
-          - cron: "30 13 * * *" timezone: "Asia/Kolkata" # Executes at 1:30 pm IST
-
+          - cron: "30 13 * * *"             
+            #timezone: timezone: "Asia/Kolkata" # Executes at 1:30 pm IST
 jobs:
   Job1:
     name: Schedule Maintenance
